@@ -40,5 +40,32 @@ const myFunction = function(){
 
 console.log(typeof anotherId);
 
+// ++++++++++++++++++++++++++++++++++++++++++++++
+
+// Stack Memory(copy) (Primitive), Heap Memory(original/reference) (Non-Primitive)
+
+let myYoutubeName = "abhinavgamingdotcom"
+
+let anotherName = myYoutubeName
+anotherName = "abhinavdotcom"
+
+console.log(anotherName);
+console.log(myYoutubeName);
+
+
+let userOne = {
+    email: "user@google.com",
+    upi: "user@ybl.com"
+}
+
+let userTwo = userOne
+
+userTwo.email = "abhinav@google.com"
+
+console.log(userOne.email);
+console.log(userTwo.email);
+
+
+
 
 
